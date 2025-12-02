@@ -5,6 +5,7 @@
   "homepage": "https://kasaxena5.github.io/",
   "dependencies": {
     "@fluentui/react": "^8.123.6",
+    "p5": "^2.1.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-redux": "^9.2.0",

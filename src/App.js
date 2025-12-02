@@ -17,10 +17,10 @@ class App extends Component {
           <PortfolioNav />
           <div>
             <Switch>
-              <Route exact path="/" component={Home} />
-              <Route path="/about" component={About} />
-              <Route path="/projects" component={Projects} />
-              <Route path="/experience" component={Experience} />
+              <Route exact path="/" render={(props) => <Home key={window.location.pathname} {...props} />}/>
+              <Route path="/about" render={(props) => <About key={window.location.pathname} {...props} />} />
+              <Route path="/projects" render={(props) => <Projects key={window.location.pathname} {...props} />} />
+              <Route path="/experience" render={(props) => <Experience key={window.location.pathname} {...props} />} />
             </Switch>
           </div>
         </div>

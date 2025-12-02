@@ -1,0 +1,22 @@
+
+.Page {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.Persona {
+  justify-content: center;
+}
+
+.Sketches {
+  display: flex;
+  padding: 20px;
+  justify-content: center;
+}
+
+.Sketch {
+  padding: 5px;
+}
