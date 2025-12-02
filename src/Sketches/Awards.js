@@ -1,17 +1,48 @@
 var Awards = (p) => {
-    let angle = 0;
+  let W = 400
+  let H = 400
+  let skills = [
+    {
+      language: 'JEE Advanced'
+    },
+    {
+      language: 'JEE Main'
+    },
+    {
+      language: 'Codeforces'
+    },
+    {
+      language: 'LeetCode'
+    },
+    {
+      language: 'GitHub'
+    },
+    {
+      language: 'AdventOfCode'
+    }
+  ]
 
-    p.setup = () => {
-      p.createCanvas(400, 400);
-    };
+  let InitializeSkills = () => {
+    skills.forEach(skill => {
+      skill.vx = p.random(1, -1)
+      skill.vy = p.random(1, -1)
+      skill.x = p.random(0, W)
+      skill.y = p.random(0, H)
+    })
+  }
 
-    p.draw = () => {
-      p.background(220);
-      p.translate(p.width / 2, p.height / 2);
-      p.rotate(angle);
-      p.rect(-50, -50, 100, 100);
-      angle += 0.01;
-    };
+  p.setup = () => {
+    p.createCanvas(W, H);
+    InitializeSkills();
+
+  };
+
+  p.draw = () => {
+    p.background(220);
+    skills.forEach(skill => {
+      p.text(skill.language, skill.x, skill.y)
+    })
+  };
 };
 
 export default Awards;

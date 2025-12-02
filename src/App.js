@@ -15,14 +15,12 @@ class App extends Component {
         <TopBar title={"Kasaxena5"} />
         <div className='App'>
           <PortfolioNav />
-          <div>
-            <Switch>
-              <Route exact path="/" render={(props) => <Home key={window.location.pathname} {...props} />}/>
-              <Route path="/about" render={(props) => <About key={window.location.pathname} {...props} />} />
-              <Route path="/projects" render={(props) => <Projects key={window.location.pathname} {...props} />} />
-              <Route path="/experience" render={(props) => <Experience key={window.location.pathname} {...props} />} />
-            </Switch>
-          </div>
+          <Switch>
+            <Route exact path="/" render={(props) => <Home key={window.location.pathname} {...props} />}/>
+            <Route path="/about" render={(props) => <About key={window.location.pathname} {...props} />} />
+            <Route path="/projects" render={(props) => <Projects key={window.location.pathname} {...props} />} />
+            <Route path="/experience" render={(props) => <Experience key={window.location.pathname} {...props} />} />
+          </Switch>
         </div>
       </div>
     );
